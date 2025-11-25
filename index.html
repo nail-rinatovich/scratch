@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flappy Bird на Scratch — играй онлайн!</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-cyan-100 min-h-screen font-sans">
+
+  <!-- Hero Section -->
+  <header class="py-12 px-4 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Flappy Bird</h1>
+    <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
+      Классика в новом исполнении! Создано на <strong>Scratch</strong> — играй прямо в браузере.
+    </p>
+    <a
+      href="#game"
+      class="mt-6 inline-block bg-red-500 hover:bg-red-600 text-white font-semibold py-3 px-8 rounded-full transition shadow-md"
+    >
+      Играть сейчас
+    </a>
+  </header>
+
+  <!-- Game Embed Section -->
+  <section id="game" class="py-8 px-4 max-w-4xl mx-auto">
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+      <!-- ВСТАВЬТЕ СЮДА EMBED-КОД СВОЕЙ ИГРЫ ИЗ SCRATCH -->
+      <iframe
+        src="https://scratch.mit.edu/projects/embed/ВАШ_ID_ИГРЫ/?autostart=false"
+        allowtransparency="true"
+        width="100%"
+        height="450"
+        frameborder="0"
+        scrolling="no"
+        class="w-full"
+      ></iframe>
+    </div>
+    <p class="text-center text-gray-600 mt-3 text-sm">
+      Управление: нажимай <strong>пробел</strong> или <strong>кликай по экрану</strong>!
+    </p>
+  </section>
+
+  <!-- Features -->
+  <section class="py-12 px-4 max-w-4xl mx-auto">
+    <h2 class="text-2xl font-bold text-gray-800 text-center mb-8">Почему стоит попробовать?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="flex items-start space-x-3">
+        <i class="fas fa-gamepad text-red-500 mt-1"></i>
+        <div>
+          <h3 class="font-semibold text-gray-800">Простое управление</h3>
+          <p class="text-gray-600">Интуитивно понятно даже новичкам</p>
+        </div>
+      </div>
+      <div class="flex items-start space-x-3">
+        <i class="fas fa-palette text-red-500 mt-1"></i>
+        <div>
+          <h3 class="font-semibold text-gray-800">Пиксельный стиль</h3>
+          <p class="text-gray-600">Ностальгия в яркой обёртке</p>
+        </div>
+      </div>
+      <div class="flex items-start space-x-3">
+        <i class="fas fa-code text-red-500 mt-1"></i>
+        <div>
+          <h3 class="font-semibold text-gray-800">Сделано на Scratch</h3>
+          <p class="text-gray-600">Полностью с нуля, с душой</p>
+        </div>
+      </div>
+      <div class="flex items-start space-x-3">
+        <i class="fas fa-bolt text-red-500 mt-1"></i>
+        <div>
+          <h3 class="font-semibold text-gray-800">Тренируй реакцию</h3>
+          <p class="text-gray-600">Каждая секунда на счету!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback / Support -->
+  <section class="py-12 px-4 bg-white/60 backdrop-blur-sm">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="text-2xl font-bold text-gray-800 mb-4">Нашли баг или хотите поддержать?</h2>
+      <p class="text-gray-600 mb-6">
+        Пишите мне — ваш отзыв помогает проекту расти!
+      </p>
+      <!-- Замените ссылку на ваш контакт (Telegram, email и т.д.) -->
+      <a
+        href="https://t.me/ваш_ник"
+        target="_blank"
+        class="inline-block bg-gray-800 hover:bg-gray-900 text-white font-medium py-2 px-6 rounded-lg transition"
+      >
+        Написать автору
+      </a>
+      <!-- Или добавьте донат-ссылку, если нужно -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center text-gray-600 text-sm">
+    <p>© 2025 [Ваше имя]. Все права защищены.</p>
+    <!-- Замените на ваш профиль Scratch -->
+    <p class="mt-1">
+      <a href="https://scratch.mit.edu/users/ваш_профиль/" target="_blank" class="text-blue-600 hover:underline">
+        Профиль на Scratch
+      </a>
+    </p>
+  </footer>
+
+</body>
+</html>
